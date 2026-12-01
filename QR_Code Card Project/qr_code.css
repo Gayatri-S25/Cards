@@ -1,0 +1,32 @@
+body{
+    /* height: 100vh; */
+    background-color: hsl(212, 45%, 89%);
+    font-family:cursive;
+    text-align: center;
+}
+
+
+.card{
+    width:302px;
+    height: 470px;
+    background-color: hsl(0, 0%, 100%);
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    box-shadow: 0px 2px 12px 0px #0000001a;
+    border-radius: 16px;
+    padding: 18px;
+    padding-bottom: 3rem;
+}
+
+img{
+    width: 100%;
+    border-radius: 8px;
+}
+
+h2{
+    color:hsl(218, 44%, 22%)
+}
+p{
+    color:hsl(216, 15%, 48%)
+}
