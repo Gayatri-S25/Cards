@@ -1,0 +1,67 @@
+body{
+     font-family: "Lexend Deca", sans-serif;
+    margin:0;
+    box-sizing: border-box;
+    background-color: #f4d04e;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+}
+
+.card-container{
+    background-color: white;
+    max-width: 350px;
+    padding: 1.5rem;
+    border:1px solid black;
+    border-radius: 16px;
+    box-shadow: 5px 5px 0 3px black ;
+    display: flex;
+    flex-direction: column;
+    /* gap:10px; */
+}
+
+.card-container > img{
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.card-container button{
+    width: 90px;
+    padding: 5px 0px;
+    background-color: #f4d04e;
+    font-weight: 600;
+    border: none;
+    border-radius: 3px;
+    margin-bottom: 15px;
+}
+
+.card-container > span {
+    font-size: 0.9rem;
+}
+
+.card-container h3{
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 15px 0px 0px 0px;
+}
+
+.card-container > p{
+ opacity: 0.5;
+ line-height: 1.5;
+ /* font-size: 1rem; */
+}
+
+.footer{
+    display: flex;
+    gap: 12px;
+}
+
+.footer img {
+    width: 48px;
+}
+
+.footer p{
+    font-weight: 600;
+}
