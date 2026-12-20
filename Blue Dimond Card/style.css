@@ -1,0 +1,105 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: hsl(217, 54%, 11%);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Outfit", sans-serif;
+   
+}
+
+.card{
+    max-width: 350px;
+    background-color: hsl(216, 50%, 16%);
+    border-radius: 16px;
+
+}
+
+.dimond{
+    width: 100%;
+    padding: 20px;
+    border-radius:29px;
+}
+
+h2{
+    padding-left: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.card > p {
+    padding-left: 20px;
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 400;
+    /* opacity: 0.5; */
+    color: hsl(215, 29%, 50%);
+    margin-bottom: 20px;
+}
+
+.details{
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    
+}
+.left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.right{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.left-text{
+    color: hsl(178, 100%, 50%);
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.right-img{
+    width: 25px;
+    height: 25px;
+}
+.right-text{
+ color: hsl(215, 34%, 51%);
+ font-size: 18px;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    padding: 0px 0px 20px 20px;
+    gap:15px;
+    font-size: 18px;
+}
+
+.profile img{
+    width: 50px;
+    height: 50px;
+    border: 1px solid white;
+    border-radius: 50%;
+}
+
+.line{
+     color:hsl(215, 34%, 51%) ;
+     opacity: 0.5;
+}
+
+.ok{
+
+    color:hsl(215, 34%, 51%) ;
+}
+
